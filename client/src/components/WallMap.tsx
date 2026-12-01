@@ -57,8 +57,8 @@ const WALL_PAD = 1;
 const FULL_VIEW_BOX: ViewBox = {
   x: 2710 * WALL_PAD,          
   y: 2650* WALL_PAD,
-  width: 2500,
-  height: 2500,
+  width: 1900,
+  height: 1900,
 };
 
 // ============================================================
@@ -72,8 +72,8 @@ const FULL_VIEW_BOX: ViewBox = {
 // Offset = canvas_center - wall_center = (1600-1615, 700-707.5) = (-15, -8)
 // Po przesunięciu: marginesy równe ze wszystkich stron (~505 SVG units poziomo, ~228 pionowo)
 const WALL_OFFSET = {
-  x: 1380,   // Przesunięcie poziome: środek ścianki na środku canvasu
-  y: 2250,   // Przesunięcie pionowe: środek ścianki na środku canvasu
+  x: 800,   // Przesunięcie poziome: środek ścianki na środku canvasu
+  y: 1950,   // Przesunięcie pionowe: środek ścianki na środku canvasu
 };
 
 // Granice całej mapy (z małym paddingiem)

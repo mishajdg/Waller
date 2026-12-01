@@ -829,8 +829,8 @@ export const matLines: Array<{ id: string; start: Point; end: Point; dashed?: bo
   { id: "mat-04",                                              start: scalePoint({ x: 908, y: 390 }),   end: scalePoint({ x: 1066, y: 386 })},
   { id: "mat-05",                                              start: scalePoint({ x: 1066, y: 386 }),  end: scalePoint({ x: 1044, y: 523 })},  
   { id: "mat-06",                                              start: scalePoint({ x: 1044, y: 523 }),  end: scalePoint({ x: 911, y: 560 }) },
-  { id: "mat-07",                                              start: scalePoint({ x: 911, y: 560 }),   end: scalePoint({ x: 826, y: 733 }) },   
-  { id: "mat-08",                                              start: scalePoint({ x: 826, y: 733 }),   end: scalePoint({ x: 828, y: 931 }) },
+  { id: "mat-07",                                              start: scalePoint({ x: 911, y: 560 }),   end: scalePoint({ x: 810, y: 700 }) },   
+  { id: "mat-08",                                              start: scalePoint({ x: 810, y: 700 }),   end: scalePoint({ x: 828, y: 931 }) },
   { id: "mat-09",                                              start: scalePoint({ x: 828, y: 931 }),   end: scalePoint({ x: 869, y: 994 }) },
   { id: "mat-10",                                              start: scalePoint({ x: 869, y: 994 }),   end: scalePoint({ x: 1165, y: 964 })},
   { id: "mat-11",                                              start: scalePoint({ x: 1165, y: 964 }),  end: scalePoint({ x: 1329, y: 735 })},
@@ -852,12 +852,12 @@ export const matLines: Array<{ id: string; start: Point; end: Point; dashed?: bo
   //{ id: "campus-mat-2",                                        start: scalePoint({ x: 565, y: 397 }),   end: scalePoint({ x: 655, y: 397 })},
   //{ id: "campus-mat-3",                                        start: scalePoint({ x: 655, y: 397 }),   end: scalePoint({ x: 655, y: 445 })},
   
-  { id: "siłownia-1-wzdłuż maty beczki",                       start: scalePoint({ x: 785, y: 239 }),   end: scalePoint({ x: 785, y: 333 })},
-  { id: "siłownia-2-wzdłuż maty beczki",                       start: scalePoint({ x: 785, y: 333 }),   end: scalePoint({ x: 848, y: 372 })},
-  { id: "siłownia-3-wzdłuż krótkiej krawędzi drążków",         start: scalePoint({ x: 848, y: 372 }),   end: scalePoint({ x: 848, y: 509 })},
-  { id: "siłownia-4-odgrodzenie od spraywall, wzdłuż campusa", start: scalePoint({ x: 848, y: 509 }),   end: scalePoint({ x: 565, y: 509 })},
-  { id: "siłownia-6-odgrodzenie od fitnessu",                  start: scalePoint({ x: 565, y: 239 }),   end: scalePoint({ x: 565, y: 509 })},
-  { id: "siłownia-7-odgrodzenie od ogródka",                   start: scalePoint({ x: 565, y: 239 }),   end: scalePoint({ x: 785, y: 239 })},
+ // { id: "siłownia-1-wzdłuż maty beczki",                       start: scalePoint({ x: 785, y: 239 }),   end: scalePoint({ x: 785, y: 333 })},
+ // { id: "siłownia-2-wzdłuż maty beczki",                       start: scalePoint({ x: 785, y: 333 }),   end: scalePoint({ x: 848, y: 372 })},
+ // { id: "siłownia-3-wzdłuż krótkiej krawędzi drążków",         start: scalePoint({ x: 848, y: 372 }),   end: scalePoint({ x: 848, y: 509 })},
+ // { id: "siłownia-4-odgrodzenie od spraywall, wzdłuż campusa", start: scalePoint({ x: 848, y: 509 }),   end: scalePoint({ x: 565, y: 509 })},
+ // { id: "siłownia-6-odgrodzenie od fitnessu",                  start: scalePoint({ x: 565, y: 239 }),   end: scalePoint({ x: 565, y: 509 })},
+ // { id: "siłownia-7-odgrodzenie od ogródka",                   start: scalePoint({ x: 565, y: 239 }),   end: scalePoint({ x: 785, y: 239 })},
 
 ];
 
