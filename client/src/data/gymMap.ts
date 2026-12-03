@@ -505,7 +505,7 @@ polygons: [
     name: "Średni przewis",
     shortName: "Średni przewis",
 
-    cameraOffset: {x:0 , y:-60},
+    cameraOffset: {x:0 , y:0},
     zoomScale: 1,
 
     polygons: [

@@ -67,47 +67,13 @@ button:focus-visible,
 .app-kiosk-header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 18px;
   padding: 6px 4px 10px;
 }
 
 /* header-copy removed — replaced by karma-header-name + mode-pill */
 
-/* === PRZYCISK TRYB KLIENT/ADMIN (development only) === */
-.header-mode-btn-wrap {
-  display: flex;
-  align-items: center;
-}
-
-.mode-pill {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 26px;
-  padding: 0 11px;
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  border-radius: 999px;
-  color: rgba(255, 255, 255, 0.75);
-  background: rgba(255, 255, 255, 0.08);
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  text-decoration: none;
-  cursor: pointer;
-  transition: background 0.18s ease, color 0.18s ease;
-}
-
-.mode-pill:hover {
-  background: rgba(255, 255, 255, 0.16);
-  color: #ffffff;
-}
-
-.mode-pill--admin {
-  border-color: rgba(255, 200, 80, 0.45);
-  color: rgba(255, 220, 100, 0.8);
-}
 
 /* keep admin-mode-pill for any legacy references */
 .admin-mode-pill {
@@ -1339,6 +1305,7 @@ dd {
   display: block;
   width: 72px;
   height: 72px;
+  margin: -14px 0px -10px;  /* ucina przezroczysty margines pliku PNG - rozmiar loga bez zmian */
   object-fit: contain;
   flex-shrink: 0;
   /* Logo jest białe/jasnoszare na przezroczystym tle — widoczne na teal bez filtra */
@@ -1348,6 +1315,7 @@ dd {
   .karma-logo-img {
     width: 80px;
     height: 80px;
+    margin: -16px 0px -12px;  /* jw. dla loga 80 px */
   }
 }
 

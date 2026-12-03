@@ -73,7 +73,7 @@ const isAdminEntry = () => {
 
 function App() {
   // === AUTH ===
-  const { isAdmin: isAuthAdmin, isLoading: isAuthLoading, signOut } = useAuth();
+  const { isAdmin: isAuthAdmin, isLoading: isAuthLoading } = useAuth();
   const wantsAdmin = isAdminEntry();
 
   // Admin jest aktywny TYLKO jeśli: (1) URL mówi admin, (2) użytkownik jest zalogowany jako admin
@@ -335,22 +335,6 @@ function App() {
           />
           {/* Nazwa obiektu */}
           <span className="karma-header-name">KARMA</span>
-        </div>
-        {/* Przycisk trybu — pozostaje do końca developmentu */}
-        <div className="header-mode-btn-wrap">
-          {isAdmin ? (
-            <button className="mode-pill mode-pill--admin" type="button" onClick={() => signOut()}>
-              Tryb admin
-            </button>
-          ) : (
-            <a
-              href="?admin=1"
-              className="mode-pill mode-pill--client"
-              aria-label="Włącz tryb admina"
-            >
-              Tryb klient
-            </a>
-          )}
         </div>
       </header>
 
